@@ -1,0 +1,13 @@
+0	Map_Knight_Pin_Compass	2	13	91	65	1	0	11
+1	Map_Knight_Pin_Compass_idle0003	107	254	3	3	0	0	0
+2	Map_Knight_Pin_Compass_idle0000	2	170	104	84	1	1	11
+3	Map_Knight_Pin_Compass_walk0002	2	170	104	84	1	1	8
+4	Map_Knight_Pin_Compass_walk0000	2	170	104	84	1	1	9
+5	Map_Knight_Pin_Compass_walk0003	2	170	104	84	1	1	8
+6	Map_Knight_Pin_Compass_idle0004	107	254	3	3	0	0	0
+7	Map_Knight_Pin_Compass_idle0002	107	254	3	3	0	0	0
+8	Map_Knight_Pin_Compass_walk0004	2	170	104	84	1	1	10
+9	Map_Knight_Pin_Compass_idle0001	2	82	104	84	1	1	11
+10	Map_Knight_Pin_Compass_walk0005	107	254	3	3	0	0	0
+11	Map_Knight_Pin_Compass_walk0001	2	170	104	84	1	1	7
+12	Map_Knight_Pin_Compass_idle0005	107	254	3	3	0	0	0
